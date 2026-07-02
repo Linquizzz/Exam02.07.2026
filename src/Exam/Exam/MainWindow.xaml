@@ -1,0 +1,25 @@
+﻿<Window x:Class="Exam.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Exam"
+        mc:Ignorable="d"
+        Title="Приложение для сортировки книг" Height="450" Width="450">
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Margin="2,206,0,0" TextWrapping="Wrap" Text="Неотсортированный массив книг:" VerticalAlignment="Top"/>
+        <ListBox Name="lstBoxBooks" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="2,227,245,93"/>
+        <Button Name="btnAdd" Content="Добавить книгу" HorizontalAlignment="Left" Margin="10,164,0,0" VerticalAlignment="Top" Click="Button_Click"/>
+        <TextBox Name="txtBoxJanr" HorizontalAlignment="Left" Margin="10,37,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" />
+        <TextBox Name="txtBoxAuthor" HorizontalAlignment="Left" Margin="10,81,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox Name="txtBoxName" HorizontalAlignment="Left" Margin="10,129,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBlock HorizontalAlignment="Left" Margin="10,16,0,0" TextWrapping="Wrap" Text="Введите жанр кнги:" VerticalAlignment="Top"/>
+        <TextBlock HorizontalAlignment="Left" Margin="10,60,0,0" TextWrapping="Wrap" Text="Введите автора кнги:" VerticalAlignment="Top"/>
+        <TextBlock HorizontalAlignment="Left" Margin="10,108,0,0" TextWrapping="Wrap" Text="Введите название кнги:" VerticalAlignment="Top"/>
+        <Button Name="btnSave" Content="Сохранить в файл" HorizontalAlignment="Left" Margin="297,353,0,0" VerticalAlignment="Top" Click="btnSave_Click"/>
+        <Button Name="btnSort" Content="Отсортировать массив" HorizontalAlignment="Left" Margin="29,353,0,0" VerticalAlignment="Top" Click="btnSort_Click"/>
+        <ListBox x:Name="lstBoxBooksSort" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="247,227,0,93"/>
+        <TextBlock HorizontalAlignment="Left" Margin="247,206,0,0" TextWrapping="Wrap" Text="Отсортированный массив книг:" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>
